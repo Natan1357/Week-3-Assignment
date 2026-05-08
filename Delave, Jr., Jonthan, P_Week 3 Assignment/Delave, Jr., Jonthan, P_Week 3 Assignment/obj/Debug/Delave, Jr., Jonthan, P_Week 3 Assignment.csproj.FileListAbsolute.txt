@@ -1,0 +1,10 @@
+C:\Users\Rachelle Rivera\source\repos\Delave, Jr., Jonthan, P_Week 3 Assignment\Delave, Jr., Jonthan, P_Week 3 Assignment\bin\Debug\Delave, Jr., Jonthan, P_Week 3 Assignment.exe.config
+C:\Users\Rachelle Rivera\source\repos\Delave, Jr., Jonthan, P_Week 3 Assignment\Delave, Jr., Jonthan, P_Week 3 Assignment\bin\Debug\Delave, Jr., Jonthan, P_Week 3 Assignment.exe
+C:\Users\Rachelle Rivera\source\repos\Delave, Jr., Jonthan, P_Week 3 Assignment\Delave, Jr., Jonthan, P_Week 3 Assignment\bin\Debug\Delave, Jr., Jonthan, P_Week 3 Assignment.pdb
+C:\Users\Rachelle Rivera\source\repos\Delave, Jr., Jonthan, P_Week 3 Assignment\Delave, Jr., Jonthan, P_Week 3 Assignment\obj\Debug\Delave, Jr., Jonthan, P_Week 3 Assignment.csproj.AssemblyReference.cache
+C:\Users\Rachelle Rivera\source\repos\Delave, Jr., Jonthan, P_Week 3 Assignment\Delave, Jr., Jonthan, P_Week 3 Assignment\obj\Debug\Delave__Jr.__Jonthan__P_Week_3_Assignment.Form1.resources
+C:\Users\Rachelle Rivera\source\repos\Delave, Jr., Jonthan, P_Week 3 Assignment\Delave, Jr., Jonthan, P_Week 3 Assignment\obj\Debug\Delave__Jr.__Jonthan__P_Week_3_Assignment.Properties.Resources.resources
+C:\Users\Rachelle Rivera\source\repos\Delave, Jr., Jonthan, P_Week 3 Assignment\Delave, Jr., Jonthan, P_Week 3 Assignment\obj\Debug\Delave, Jr., Jonthan, P_Week 3 Assignment.csproj.GenerateResource.cache
+C:\Users\Rachelle Rivera\source\repos\Delave, Jr., Jonthan, P_Week 3 Assignment\Delave, Jr., Jonthan, P_Week 3 Assignment\obj\Debug\Delave, Jr., Jonthan, P_Week 3 Assignment.csproj.CoreCompileInputs.cache
+C:\Users\Rachelle Rivera\source\repos\Delave, Jr., Jonthan, P_Week 3 Assignment\Delave, Jr., Jonthan, P_Week 3 Assignment\obj\Debug\Delave, Jr., Jonthan, P_Week 3 Assignment.exe
+C:\Users\Rachelle Rivera\source\repos\Delave, Jr., Jonthan, P_Week 3 Assignment\Delave, Jr., Jonthan, P_Week 3 Assignment\obj\Debug\Delave, Jr., Jonthan, P_Week 3 Assignment.pdb
